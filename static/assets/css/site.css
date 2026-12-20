@@ -272,6 +272,8 @@ a:hover { color: var(--ember-300); }
 .mk-grid { display: grid; gap: var(--space-5); }
 .mk-grid--services { grid-template-columns: repeat(3, 1fr); }
 .mk-grid--work { grid-template-columns: repeat(2, 1fr); }
+.mk-card--full { grid-column: 1 / -1; }
+.mk-card .mk-card__links { display: flex; flex-wrap: wrap; gap: var(--space-3); margin: var(--space-6) 0 0; }
 
 /* --- How we work band -------------------------------------- */
 .mk-statement {
